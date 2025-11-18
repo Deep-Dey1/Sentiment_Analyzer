@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentiment Analyzer - AI-Powered Emotion Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🎭</span>
+                <span class="logo-text">SentimentAI</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Understand Emotions</span>
+                <span class="title-line gradient-text">In Real-Time</span>
+            </h1>
+            <p class="hero-subtitle">
+                Powered by advanced AI and DistilBERT technology, analyze sentiment 
+                with 87.6% accuracy. Fast, reliable, and intelligent.
+            </p>
+            <div class="hero-buttons">
+                <a href="/chat" class="btn btn-primary">
+                    <span>Start Analyzing</span>
+                    <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </a>
+                <a href="#how-it-works" class="btn btn-secondary">
+                    <span>Learn More</span>
+                </a>
+            </div>
+
+            <!-- Stats -->
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-value">87.6%</div>
+                    <div class="stat-label">Accuracy</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">&lt;1s</div>
+                    <div class="stat-label">Response Time</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">25k+</div>
+                    <div class="stat-label">Trained Samples</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Animated Demo Preview -->
+        <div class="demo-preview">
+            <div class="demo-card glass">
+                <div class="demo-input">
+                    <div class="typing-indicator">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <p class="demo-text">This movie was absolutely amazing!</p>
+                </div>
+                <div class="demo-result positive">
+                    <div class="result-icon">😊</div>
+                    <div class="result-content">
+                        <div class="result-label">Positive</div>
+                        <div class="result-confidence">94.2% confident</div>
+                    </div>
+                    <div class="result-bar">
+                        <div class="result-fill positive-fill" style="width: 94.2%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2 class="section-title">Powerful Features</h2>
+            <p class="section-subtitle">Everything you need for sentiment analysis</p>
+        </div>
+        
+        <div class="features-grid">
+            <div class="feature-card glass">
+                <div class="feature-icon">⚡</div>
+                <h3 class="feature-title">Lightning Fast</h3>
+                <p class="feature-description">
+                    Get instant sentiment predictions in under a second with our optimized model.
+                </p>
+            </div>
+            
+            <div class="feature-card glass">
+                <div class="feature-icon">🎯</div>
+                <h3 class="feature-title">Highly Accurate</h3>
+                <p class="feature-description">
+                    87.6% accuracy powered by DistilBERT, trained on 50,000 movie reviews.
+                </p>
+            </div>
+            
+            <div class="feature-card glass">
+                <div class="feature-icon">💬</div>
+                <h3 class="feature-title">Real-Time Analysis</h3>
+                <p class="feature-description">
+                    Type and get instant feedback with confidence scores and detailed insights.
+                </p>
+            </div>
+            
+            <div class="feature-card glass">
+                <div class="feature-icon">🔒</div>
+                <h3 class="feature-title">Private & Secure</h3>
+                <p class="feature-description">
+                    Your data stays private. All processing happens locally on our server.
+                </p>
+            </div>
+            
+            <div class="feature-card glass">
+                <div class="feature-icon">📊</div>
+                <h3 class="feature-title">Detailed Insights</h3>
+                <p class="feature-description">
+                    Get probability scores, confidence levels, and sentiment strength analysis.
+                </p>
+            </div>
+            
+            <div class="feature-card glass">
+                <div class="feature-icon">🎨</div>
+                <h3 class="feature-title">Beautiful UI</h3>
+                <p class="feature-description">
+                    Modern, responsive design with smooth animations and intuitive interface.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="section-header">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Simple, powerful, intelligent</p>
+        </div>
+        
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">01</div>
+                <div class="step-content">
+                    <h3 class="step-title">Enter Your Text</h3>
+                    <p class="step-description">
+                        Type or paste any text you want to analyze. Works with reviews, 
+                        comments, feedback, or any written content.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">02</div>
+                <div class="step-content">
+                    <h3 class="step-title">AI Processes</h3>
+                    <p class="step-description">
+                        Our DistilBERT model analyzes the text, understanding context, 
+                        tone, and emotional content with neural networks.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">03</div>
+                <div class="step-content">
+                    <h3 class="step-title">Get Results</h3>
+                    <p class="step-description">
+                        Receive instant sentiment classification (positive/negative) with 
+                        confidence scores and detailed probability breakdown.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-content glass">
+            <h2 class="section-title">About This Project</h2>
+            <p class="about-text">
+                This sentiment analyzer is built with cutting-edge AI technology, using 
+                DistilBERT - a lightweight yet powerful transformer model. Trained on the 
+                IMDb dataset with 50,000 movie reviews, it achieves professional-grade 
+                accuracy while maintaining fast inference speeds.
+            </p>
+            <div class="tech-stack">
+                <div class="tech-item">
+                    <span class="tech-icon">🤖</span>
+                    <span class="tech-name">DistilBERT</span>
+                </div>
+                <div class="tech-item">
+                    <span class="tech-icon">🐍</span>
+                    <span class="tech-name">Python</span>
+                </div>
+                <div class="tech-item">
+                    <span class="tech-icon">🔥</span>
+                    <span class="tech-name">PyTorch</span>
+                </div>
+                <div class="tech-item">
+                    <span class="tech-icon">🌐</span>
+                    <span class="tech-name">Flask</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2 class="cta-title">Ready to Analyze?</h2>
+            <p class="cta-subtitle">Start understanding emotions in your text today</p>
+            <a href="/chat" class="btn btn-primary btn-large">
+                <span>Get Started Now</span>
+                <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-text">
+                <p>&copy; 2025 SentimentAI. Built with ❤️ and AI.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Privacy</a>
+                <a href="#" class="footer-link">Terms</a>
+                <a href="#" class="footer-link">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

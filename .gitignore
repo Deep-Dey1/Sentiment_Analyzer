@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Model files (too large for git)
+models/
+model_training/models/
+*.pt
+*.pth
+*.bin
+*.onnx
+pytorch_model.bin
+model.safetensors
+
+# Data cache
+data/
+.cache/
+huggingface/
+
+# Training outputs
+outputs/
+runs/
+logs/
+checkpoints/
+analysis/
+model_training/models/distilbert-sentiment/
+
+# Analysis files (too large)
+*.png
+*.html
+*.csv
+plots/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment
+.env
+.env.local
+
+# Documentation (keeping only main README)
+SETUP_COMPLETE.md
+ANALYSIS_GUIDE.md
+USAGE.md

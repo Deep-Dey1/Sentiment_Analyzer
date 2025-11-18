@@ -1,0 +1,38 @@
+# Training Configuration for DistilBERT Sentiment Analysis
+# Optimized for GTX 1650 (4GB VRAM) and Intel i5
+
+model:
+  name: "distilbert-base-uncased"
+  num_labels: 2  # Binary sentiment (positive/negative)
+  max_length: 128  # Reduced for faster training
+
+dataset:
+  name: "imdb"  # Standard sentiment analysis dataset
+  train_size: null  # Use full training set
+  test_size: null   # Use full test set
+  validation_split: 0.1
+
+training:
+  output_dir: "./models/distilbert-sentiment"
+  num_epochs: 3
+  batch_size: 16  # Optimized for GTX 1650
+  learning_rate: 0.00002
+  weight_decay: 0.01
+  warmup_steps: 500
+  logging_steps: 100
+  save_steps: 1000
+  eval_steps: 500
+  save_total_limit: 2
+  
+  # GPU optimization
+  fp16: true  # Mixed precision training for faster training
+  gradient_accumulation_steps: 2
+  dataloader_num_workers: 2
+  
+  # Early stopping
+  early_stopping_patience: 3
+  early_stopping_threshold: 0.01
+
+evaluation:
+  metric: "accuracy"
+  batch_size: 32

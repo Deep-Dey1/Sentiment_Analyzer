@@ -1,0 +1,10 @@
+# Flask Web Application Dependencies
+flask==2.3.2
+werkzeug==2.3.6
+
+# Model Dependencies
+torch>=2.0.0
+transformers>=4.30.0
+
+# Utilities
+numpy>=1.24.0
