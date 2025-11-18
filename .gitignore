@@ -11,7 +11,8 @@ ENV/
 
 # Model files (too large for git)
 models/
-model_training/models/
+model_training/models/distilbert-sentiment/final_model/
+model_training/models/distilbert-sentiment/checkpoint-*/
 *.pt
 *.pth
 *.bin
@@ -29,14 +30,13 @@ outputs/
 runs/
 logs/
 checkpoints/
-analysis/
-model_training/models/distilbert-sentiment/
 
-# Analysis files (too large)
-*.png
-*.html
-*.csv
-plots/
+# Analysis files - Keep plots and reports for GitHub
+# analysis/
+# *.png
+# *.html
+# *.csv
+# plots/
 
 # IDE
 .vscode/

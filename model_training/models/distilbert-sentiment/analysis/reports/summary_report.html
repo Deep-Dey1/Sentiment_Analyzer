@@ -1,0 +1,225 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Model Training Report - DistilBERT Sentiment Analysis</title>
+            <style>
+                body {
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    margin: 40px;
+                    background-color: #f5f5f5;
+                }
+                .container {
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    background-color: white;
+                    padding: 30px;
+                    border-radius: 10px;
+                    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                }
+                h1 {
+                    color: #2E86AB;
+                    border-bottom: 3px solid #2E86AB;
+                    padding-bottom: 10px;
+                }
+                h2 {
+                    color: #A23B72;
+                    margin-top: 30px;
+                }
+                .metric {
+                    display: inline-block;
+                    margin: 15px;
+                    padding: 20px;
+                    background-color: #f8f9fa;
+                    border-left: 4px solid #2E86AB;
+                    border-radius: 5px;
+                    min-width: 200px;
+                }
+                .metric-value {
+                    font-size: 32px;
+                    font-weight: bold;
+                    color: #2E86AB;
+                }
+                .metric-label {
+                    font-size: 14px;
+                    color: #666;
+                    text-transform: uppercase;
+                }
+                .status-good { color: #06A77D; }
+                .status-warning { color: #F18F01; }
+                .status-bad { color: #C73E1D; }
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin: 20px 0;
+                }
+                th, td {
+                    padding: 12px;
+                    text-align: left;
+                    border-bottom: 1px solid #ddd;
+                }
+                th {
+                    background-color: #2E86AB;
+                    color: white;
+                }
+                tr:hover {
+                    background-color: #f5f5f5;
+                }
+                .timestamp {
+                    color: #666;
+                    font-size: 12px;
+                    text-align: right;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>🎭 Sentiment Analysis Model Training Report</h1>
+                <p class="timestamp">Generated: 2025-11-16 20:28:07</p>
+                
+                <h2>📊 Key Performance Metrics</h2>
+                <div>
+                    <div class="metric">
+                        <div class="metric-label">Accuracy</div>
+                        <div class="metric-value">87.58%</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-label">F1 Score</div>
+                        <div class="metric-value">0.8780</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-label">Precision</div>
+                        <div class="metric-value">0.8627</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-label">Recall</div>
+                        <div class="metric-value">0.8939</div>
+                    </div>
+                    <div class="metric">
+                        <div class="metric-label">ROC AUC</div>
+                        <div class="metric-value">0.9502</div>
+                    </div>
+                </div>
+                
+                <h2>📈 All Metrics</h2>
+                <table>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Value</th>
+                        <th>Status</th>
+                    </tr>
+        
+                    <tr>
+                        <td>Accuracy</td>
+                        <td><strong>0.8758</strong></td>
+                        <td class="status-warning">Good</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Correct Predictions</td>
+                        <td><strong>21896.0000</strong></td>
+                        <td class="status-good">Excellent</td>
+                    </tr>
+                
+                    <tr>
+                        <td>F1</td>
+                        <td><strong>0.8780</strong></td>
+                        <td class="status-warning">Good</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Incorrect Predictions</td>
+                        <td><strong>3104.0000</strong></td>
+                        <td class="status-good">Excellent</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Mcc</td>
+                        <td><strong>0.7522</strong></td>
+                        <td class="status-bad">Fair</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Negative F1</td>
+                        <td><strong>0.8736</strong></td>
+                        <td class="status-warning">Good</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Negative Precision</td>
+                        <td><strong>0.8899</strong></td>
+                        <td class="status-warning">Good</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Negative Recall</td>
+                        <td><strong>0.8578</strong></td>
+                        <td class="status-warning">Good</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Positive F1</td>
+                        <td><strong>0.8780</strong></td>
+                        <td class="status-warning">Good</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Positive Precision</td>
+                        <td><strong>0.8627</strong></td>
+                        <td class="status-warning">Good</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Positive Recall</td>
+                        <td><strong>0.8939</strong></td>
+                        <td class="status-warning">Good</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Pr Auc</td>
+                        <td><strong>0.9491</strong></td>
+                        <td class="status-good">Excellent</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Precision</td>
+                        <td><strong>0.8627</strong></td>
+                        <td class="status-warning">Good</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Recall</td>
+                        <td><strong>0.8939</strong></td>
+                        <td class="status-warning">Good</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Roc Auc</td>
+                        <td><strong>0.9502</strong></td>
+                        <td class="status-good">Excellent</td>
+                    </tr>
+                
+                    <tr>
+                        <td>Total Samples</td>
+                        <td><strong>25000.0000</strong></td>
+                        <td class="status-good">Excellent</td>
+                    </tr>
+                
+                </table>
+                
+                <h2>📂 Generated Files</h2>
+                <ul>
+                    <li><strong>Plots:</strong> training_curves.png, confusion_matrix.png, roc_curve.png, etc.</li>
+                    <li><strong>Reports:</strong> classification_report.csv, metrics.json, prediction analysis CSVs</li>
+                    <li><strong>Interactive:</strong> training_curves_interactive.html</li>
+                </ul>
+                
+                <h2>ℹ️ Model Information</h2>
+                <p><strong>Model:</strong> DistilBERT (distilbert-base-uncased)</p>
+                <p><strong>Dataset:</strong> IMDb Movie Reviews</p>
+                <p><strong>Task:</strong> Binary Sentiment Classification</p>
+                
+            </div>
+        </body>
+        </html>
+        

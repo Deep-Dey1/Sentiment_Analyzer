@@ -1,0 +1,21 @@
+{
+    "accuracy": 0.87584,
+    "f1": 0.878044947351878,
+    "precision": 0.8627239036442248,
+    "recall": 0.89392,
+    "mcc": 0.7521719103873483,
+    "roc_auc": 0.9502101184000001,
+    "pr_auc": 0.9490749749684096,
+    "optimal_threshold": 0.5798506140708923,
+    "total_samples": 25000,
+    "correct_predictions": 21896,
+    "incorrect_predictions": 3104,
+    "negative_precision": 0.8899402390438247,
+    "negative_recall": 0.85776,
+    "negative_f1": 0.8735538536744337,
+    "positive_precision": 0.8627239036442248,
+    "positive_recall": 0.89392,
+    "positive_f1": 0.878044947351878,
+    "timestamp": "2025-11-16T20:28:07.751489",
+    "model": "DistilBERT"
+}

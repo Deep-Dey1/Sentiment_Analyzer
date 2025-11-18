@@ -1,0 +1,2 @@
+accuracy,f1,precision,recall,mcc,roc_auc,pr_auc,optimal_threshold,total_samples,correct_predictions,incorrect_predictions,negative_precision,negative_recall,negative_f1,positive_precision,positive_recall,positive_f1,timestamp,model
+0.87584,0.878044947351878,0.8627239036442248,0.89392,0.7521719103873483,0.9502101184000001,0.9490749749684096,0.5798506140708923,25000,21896,3104,0.8899402390438247,0.85776,0.8735538536744337,0.8627239036442248,0.89392,0.878044947351878,2025-11-16T20:28:07.751489,DistilBERT
